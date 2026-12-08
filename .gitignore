@@ -1,0 +1,50 @@
+# ============================================================
+# FOTOS BAIXADAS - NUNCA versionar
+# ------------------------------------------------------------
+# Sao imagens de produto de terceiros (propriedade das marcas)
+# e podem passar de varios GB. O repositorio guarda o PROCESSO,
+# nao o resultado.
+# ============================================================
+PHOTOS */
+PHOTOS CANRAE/
+PHOTOS GLEAMLEY/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+
+# Relatorios e manifestos gerados pela execucao
+_manifest.csv
+_manifest.json
+_auditoria.html
+_decisoes.csv
+
+# ============================================================
+# PYTHON
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+
+# Downloads interrompidos
+*.part
+
+# ============================================================
+# EDITOR / SO
+# ============================================================
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
